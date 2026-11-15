@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café Mambo, café de spécialité du Nevado del Tolima</title>
+  <meta name="description" content="Café de spécialité 84+ SCA de la finca Alto Bonito, cultivé à plus de 1 800 m sur les sols volcaniques du Nevado del Tolima (Colombie). Sélectionné par Claire Yedess, livré chez vous en France.">
+  <!-- Maquette de présentation : à retirer à l'ouverture de la boutique -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1B2224">
+  <meta property="og:title" content="Café Mambo : deux montagnes, une famille, votre tasse">
+  <meta property="og:description" content="Le café d’une famille du canyon du Combeima, au pied du Nevado del Tolima. 84+ SCA. Livré en France.">
+  <meta property="og:type" content="website">
+  <script>document.documentElement.classList.add('js'); if (new URLSearchParams(location.search).get('v') === '3') document.documentElement.classList.add('lux');</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Gloock&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Café Mambo, Alto Bonito, Cañón del Combeima",
+    "brand": {"@type": "Brand", "name": "Café Mambo"},
+    "description": "Café de spécialité 84+ SCA, variété Castillo La Trinidad, cultivé à plus de 1 800 m à Ibagué, Tolima, Colombie. Notes de chocolat, épices et fruits rouges.",
+    "countryOfOrigin": "CO",
+    "offers": {"@type": "AggregateOffer", "priceCurrency": "EUR", "lowPrice": "16.90", "highPrice": "54.00", "availability": "https://schema.org/InStock"}
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#histoire">Aller au contenu</a>
+
+  <header class="nav" data-nav>
+    <a class="nav__brand" href="#top" aria-label="Café Mambo, accueil">
+      <svg class="mark" viewBox="0 0 120 80" fill="none" aria-hidden="true">
+        <path d="M6 74 L31 12 L58 50 L88 6 L114 74" stroke="currentColor" stroke-width="8" stroke-linejoin="miter"/>
+        <path d="M79.4 18.6 L88 6 L96.6 27.4 L92 23 L88.5 27 L85 22 Z" fill="currentColor"/>
+        <path d="M58 58 C55 63 61 66 58 74" stroke="var(--cerise)" stroke-width="3.5" stroke-linecap="round"/>
+      </svg>
+      <span>Café Mambo</span>
+    </a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <a href="#histoire">Histoire</a>
+      <a href="#terroir">Terroir</a>
+      <a href="#degustation">Dégustation</a>
+      <a href="#rituels">Rituels</a>
+      <a href="#boutique">Boutique</a>
+    </nav>
+    <button class="nav__cart" data-cart-open aria-label="Ouvrir le panier">
+      Panier <span class="nav__count" data-cart-count>0</span>
+    </button>
+  </header>
+
+  <main id="top">
+    <!-- HERO : surface d'un espresso en WebGL -->
+    <section class="hero">
+      <div class="hero__cup" data-cup aria-hidden="true">
+        <canvas class="hero__coffee" data-coffee></canvas>
+        <video class="hero__video" data-hero-video muted loop playsinline preload="auto"></video>
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <svg class="hero__mark" viewBox="0 0 120 80" fill="none" aria-hidden="true">
+          <path class="draw" d="M6 74 L31 12 L58 50 L88 6 L114 74" stroke="#EEF1EC" stroke-width="3.2" stroke-linejoin="miter"/>
+          <path class="snow" d="M79.4 18.6 L88 6 L96.6 27.4 L92 23 L88.5 27 L85 22 Z" fill="#EEF1EC"/>
+          <path class="draw river" d="M58 56 C55 62 61 66 58 74" stroke="#C9374A" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <h1 class="hero__title" data-split>Deux montagnes, une famille, votre premier café.</h1>
+        <p class="hero__lead">Du Nevado del Tolima à votre table, choisi par Claire Yedess.</p>
+        <div class="hero__cta">
+          <a class="btn btn--light magnetic" href="#boutique">Goûter le café</a>
+          <a class="hero__link" href="#histoire">Lire notre histoire</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANIFESTE -->
+    <section class="manifesto" id="histoire">
+      <canvas class="manifesto__beans" data-beansfall aria-hidden="true"></canvas>
+      <p class="manifesto__text" data-words>Dans la finca Alto Bonito, le café n’est pas une boisson. C’est un membre de la famille, celui qu’on sert en premier et qu’on partage avec ceux qu’on aime.</p>
+    </section>
+
+    <!-- LE M -->
+    <section class="mark-story">
+      <div class="mark-story__art">
+        <svg class="mark-story__svg" viewBox="0 0 120 80" fill="none" data-mark-scroll aria-labelledby="mtitle">
+          <title id="mtitle">Le logo Café Mambo : deux sommets forment la lettre M</title>
+          <path class="ms-left" d="M6 74 L31 12 L58 50" stroke="currentColor" stroke-width="5"/>
+          <path class="ms-right" d="M58 50 L88 6 L114 74" stroke="currentColor" stroke-width="5"/>
+          <path class="ms-snow" d="M79.4 18.6 L88 6 L96.6 27.4 L92 23 L88.5 27 L85 22 Z" fill="currentColor"/>
+          <path class="ms-river" d="M58 56 C55 62 61 66 58 74" stroke="var(--cerise)" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <ul class="mark-story__legend">
+          <li class="lg lg--left">Les crêtes du canyon du Combeima</li>
+          <li class="lg lg--right">Le Nevado del Tolima, que les anciens appelaient Dulima</li>
+          <li class="lg lg--river">Le río Combeima, et la vallée où pousse notre café</li>
+        </ul>
+      </div>
+      <div class="mark-story__copy">
+        <h2>Notre M est dessiné par deux sommets.</h2>
+        <p>À droite, le Nevado del Tolima et ses neiges éternelles, volcan endormi dont les cendres ont fait la terre la plus fertile de la région. À gauche, les crêtes qui ferment le canyon du Combeima. Entre les deux, une vallée, une rivière, et la Vereda Llanitos.</p>
+        <p>Mambo, c’est le rythme de cette vallée : le travail qui commence avant le soleil, la musique dans la cuisine, la tasse qui passe de main en main.</p>
+      </div>
+    </section>
+
+    <!-- CLAIRE -->
+    <section class="claire">
+      <div class="claire__head">
+        <h2>Claire Yedess voyage pour les gens, avant les paysages.</h2>
+        <p>Passionnée par les cultures du monde et leurs histoires, elle a toujours cherché le même moment : celui où l’on vous tend une tasse et où l’on commence à se raconter. Trois pays l’ont menée jusqu’à notre café.</p>
+      </div>
+      <svg class="journey__route" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M10 90 C 200 10, 380 110, 520 60 S 860 20, 990 70" stroke="currentColor" stroke-width="1.5" fill="none" stroke-dasharray="4 8"/>
+      </svg>
+      <ol class="journey" data-journey>
+        <li class="journey__step">
+          <h3>Maurice</h3>
+          <p>Sur une île où se mêlent l’Inde, l’Afrique et l’Europe, elle découvre que le café raconte d’abord ceux qui le boivent ensemble.</p>
+        </li>
+        <li class="journey__step">
+          <h3>Pérou</h3>
+          <p>Dans les Andes, elle apprend la patience des cultures d’altitude et le respect de la terre qui nourrit.</p>
+        </li>
+        <li class="journey__step">
+          <h3>Colombie</h3>
+          <p>À Ibagué, au bord du Nevado del Tolima, elle rencontre une famille, sa ferme et un café d’une énergie qu’elle n’avait jamais goûtée.</p>
+        </li>
+      </ol>
+      <p class="quote">Dans cette famille, on ne vous offre pas un café : on vous fait entrer dans la maison. Claire a voulu que vous puissiez vivre cela en France, chez vous.</p>
+    </section>
+
+    <!-- TERROIR : paysage en parallaxe -->
+    <section class="terroir" id="terroir">
+      <div class="terroir__stage" data-terroir>
+        <div class="sky" aria-hidden="true"></div>
+        <svg class="ridges" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" data-ridges></svg>
+        <div class="mist" aria-hidden="true"><span></span><span></span><span></span></div>
+        <video class="lux-video" data-lux-video="assets/video/44269-720.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <div class="terroir__veil" aria-hidden="true"></div>
+        <div class="terroir__meter" aria-hidden="true">
+          <span class="terroir__alt" data-alt>1 800</span><span class="terroir__unit">m</span>
+        </div>
+        <div class="terroir__intro">
+          <h2>Vereda Llanitos, canyon du Combeima.</h2>
+          <p>Ibagué, Tolima, Colombie. Finca cafetera Alto Bonito, au-dessus de 1&nbsp;800&nbsp;mètres.</p>
+        </div>
+      </div>
+      <div class="facts">
+        <article class="fact">
+          <h3>Une terre de volcan</h3>
+          <p>Les caféiers poussent sur les sols nés du volcan Dulima, nom ancien du Nevado del Tolima. Une terre riche en minéraux, qui nourrit chaque plant en profondeur.</p>
+        </article>
+        <article class="fact">
+          <h3>Ombre et brume</h3>
+          <p>Des arbres d’ombrage protègent les caféiers, et la brume de la montagne les enveloppe presque chaque jour. La température reste douce, le grain ne brûle jamais au soleil.</p>
+        </article>
+        <article class="fact">
+          <h3>Une maturation lente</h3>
+          <p>Altitude, volcan, ombre et brume : la cerise mûrit lentement. Le grain a le temps de concentrer ses sucres, de construire une acidité brillante et une vraie complexité en tasse.</p>
+        </article>
+        <article class="fact">
+          <h3>Castillo La Trinidad</h3>
+          <p>Une variété colombienne réputée pour sa résistance en montagne, et qui révèle tout son potentiel aromatique quand elle est cultivée en altitude, avec soin.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- DÉGUSTATION : l'espresso coule au défilement -->
+    <section class="tasting" id="degustation" data-tasting>
+      <div class="tasting__pin">
+        <div class="tasting__cup">
+          <canvas data-pour aria-label="Une tasse se remplit de café" role="img"></canvas>
+          <video class="lux-video" data-lux-video="assets/video/236-720.mp4" muted loop playsinline preload="none" aria-label="Du café versé dans une tasse"></video>
+        </div>
+        <div class="tasting__notes">
+          <h2>Ce que vous allez goûter</h2>
+          <p class="tasting__score"><span data-score>84</span>+ points SCA</p>
+          <p class="tasting__sub">Au-dessus de 80 points, un café entre dans la catégorie spécialité : sans défaut, avec une vraie personnalité.</p>
+          <dl class="notes">
+            <div class="note" data-note><dt>Arôme</dt><dd>Floral, intense</dd></div>
+            <div class="note" data-note><dt>Saveur</dt><dd>Chocolat, épices douces, fruits rouges</dd></div>
+            <div class="note" data-note><dt>Acidité</dt><dd>Moyenne à haute, brillante et équilibrée</dd><span class="bar"><i style="--v:.72"></i></span></div>
+            <div class="note" data-note><dt>Corps</dt><dd>Moyen, crémeux et structuré</dd><span class="bar"><i style="--v:.55"></i></span></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOUTIQUE -->
+    <section class="shop" id="boutique">
+      <div class="shop__head">
+        <h2>Le café d’Alto Bonito, chez vous.</h2>
+        <p>Un seul café, une seule finca, une seule famille. Choisissez votre format et votre mouture, on s’occupe du reste.</p>
+      </div>
+
+      <div class="product" data-product>
+        <div class="product__visual" data-tilt>
+          <div class="bag">
+            <div class="bag__top"></div>
+            <div class="bag__label">
+              <svg viewBox="0 0 120 80" fill="none" aria-hidden="true">
+                <path d="M6 74 L31 12 L58 50 L88 6 L114 74" stroke="currentColor" stroke-width="7"/>
+                <path d="M79.4 18.6 L88 6 L96.6 27.4 L92 23 L88.5 27 L85 22 Z" fill="currentColor"/>
+                <path d="M58 58 C55 63 61 66 58 74" stroke="#C9374A" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+              <strong>Café Mambo</strong>
+              <span>Alto Bonito, Combeima</span>
+              <em>Tolima, Colombie</em>
+              <small data-bag-weight>250 g</small>
+            </div>
+            <div class="bag__shine"></div>
+          </div>
+          <div class="beans" aria-hidden="true" data-beans></div>
+          <video class="lux-video" data-lux-video="assets/video/4982-720.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+          <div class="lot"><svg viewBox="0 0 120 80" fill="none" aria-hidden="true"><path d="M6 74 L31 12 L58 50 L88 6 L114 74" stroke="currentColor" stroke-width="6"/><path d="M79.4 18.6 L88 6 L96.6 27.4 L92 23 L88.5 27 L85 22 Z" fill="currentColor"/><path d="M58 58 C55 63 61 66 58 74" stroke="#C9374A" stroke-width="3" stroke-linecap="round"/></svg><strong>Café Mambo</strong><span>Finca Alto Bonito</span><span>Vereda Llanitos, Ibagué, Tolima</span><em>Claire Yedess</em></div>
+        </div>
+
+        <form class="product__form" data-form>
+          <h3 class="product__name">Alto Bonito, canyon du Combeima</h3>
+          <p class="product__meta">Castillo La Trinidad, 1&nbsp;800&nbsp;m+, 84+ SCA</p>
+          <p class="product__price"><span data-price>16,90 €</span> <s data-price-old hidden></s></p>
+
+          <fieldset class="opt">
+            <legend>Format</legend>
+            <div class="seg">
+              <label><input type="radio" name="size" value="250" checked><span>250 g</span></label>
+              <label><input type="radio" name="size" value="500"><span>500 g</span></label>
+              <label><input type="radio" name="size" value="1000"><span>1 kg</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="opt">
+            <legend>Mouture</legend>
+            <div class="seg seg--wrap">
+              <label><input type="radio" name="grind" value="Grains" checked><span>En grains</span></label>
+              <label><input type="radio" name="grind" value="Filtre"><span>Filtre</span></label>
+              <label><input type="radio" name="grind" value="Piston"><span>Piston</span></label>
+              <label><input type="radio" name="grind" value="Espresso"><span>Espresso</span></label>
+              <label><input type="radio" name="grind" value="Italienne"><span>Italienne</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="opt">
+            <legend>Achat</legend>
+            <div class="plans">
+              <label class="plan"><input type="radio" name="plan" value="once" checked><span><b>Une fois</b><small>Sans engagement</small></span></label>
+              <label class="plan"><input type="radio" name="plan" value="sub"><span><b data-lux="Votre café réservé">Abonnement, −15 %</b><small data-lux="Mis de côté pour vous à chaque récolte et livré à votre rythme. Modifiable d’un simple message.">Livré toutes les 2, 4 ou 6 semaines. Modifiable à tout moment.</small></span></label>
+            </div>
+          </fieldset>
+
+          <div class="product__actions">
+            <div class="qty" role="group" aria-label="Quantité">
+              <button type="button" data-qty="-1" aria-label="Retirer un">−</button>
+              <output data-qty-val>1</output>
+              <button type="button" data-qty="1" aria-label="Ajouter un">+</button>
+            </div>
+            <button class="btn btn--cerise btn--block" type="submit">Ajouter au panier</button>
+          </div>
+
+          <ul class="assure">
+            <li>Livraison offerte dès 45 € en France métropolitaine</li>
+            <li data-lux="Claire prépare et confirme chaque commande personnellement">Commande confirmée avec Claire sur WhatsApp</li>
+            <li>Lot traçable jusqu’à la finca Alto Bonito</li>
+          </ul>
+        </form>
+      </div>
+
+      <div class="gift">
+        <div>
+          <h3>Le coffret famille</h3>
+          <p>Deux sachets de 500 g, une carte de la vallée du Combeima et le guide des rituels. Pour offrir, ou pour ne jamais en manquer.</p>
+        </div>
+        <button class="btn btn--light" data-add-gift>Ajouter le coffret, 56,00 €</button>
+      </div>
+    </section>
+
+    <!-- RITUELS -->
+    <section class="rituals" id="rituels">
+      <h2>Chaque maison a son rituel.</h2>
+      <p class="rituals__lead">Voici les nôtres, pour tirer le meilleur de ce café chez vous.</p>
+      <div class="tabs" role="tablist" aria-label="Méthodes de préparation">
+        <button role="tab" aria-selected="true" aria-controls="r-filtre" id="t-filtre">Filtre</button>
+        <button role="tab" aria-selected="false" aria-controls="r-piston" id="t-piston" tabindex="-1">Piston</button>
+        <button role="tab" aria-selected="false" aria-controls="r-italienne" id="t-italienne" tabindex="-1">Italienne</button>
+        <button role="tab" aria-selected="false" aria-controls="r-espresso" id="t-espresso" tabindex="-1">Espresso</button>
+      </div>
+      <div class="panels">
+        <div class="panel" role="tabpanel" id="r-filtre" aria-labelledby="t-filtre">
+          <dl class="recipe"><div><dt>Café</dt><dd>15 g</dd></div><div><dt>Eau</dt><dd>250 ml à 93 °C</dd></div><div><dt>Temps</dt><dd>3 min</dd></div></dl>
+          <p>Mouture moyenne-fine. Mouillez le café avec 40 ml d’eau et attendez 30 secondes : c’est là que s’ouvre l’arôme floral. Versez le reste en cercles lents. La tasse révèle les fruits rouges et l’acidité brillante.</p>
+        </div>
+        <div class="panel" role="tabpanel" id="r-piston" aria-labelledby="t-piston" hidden>
+          <dl class="recipe"><div><dt>Café</dt><dd>30 g</dd></div><div><dt>Eau</dt><dd>500 ml à 94 °C</dd></div><div><dt>Temps</dt><dd>4 min</dd></div></dl>
+          <p>Mouture grossière. Versez, remuez une fois, couvrez. Après quatre minutes, pressez doucement. Le corps crémeux et le chocolat prennent toute la place : la tasse du dimanche en famille.</p>
+        </div>
+        <div class="panel" role="tabpanel" id="r-italienne" aria-labelledby="t-italienne" hidden>
+          <dl class="recipe"><div><dt>Café</dt><dd>Panier plein, non tassé</dd></div><div><dt>Eau</dt><dd>Chaude, sous la valve</dd></div><div><dt>Feu</dt><dd>Doux</dd></div></dl>
+          <p>Partez d’une eau déjà chaude pour ne pas cuire le café. Retirez la cafetière dès que le café commence à siffler. Un café dense, chocolaté, épicé : celui qu’on boit debout avant de partir.</p>
+        </div>
+        <div class="panel" role="tabpanel" id="r-espresso" aria-labelledby="t-espresso" hidden>
+          <dl class="recipe"><div><dt>Café</dt><dd>18 g</dd></div><div><dt>En tasse</dt><dd>36 g</dd></div><div><dt>Temps</dt><dd>27 à 30 s</dd></div></dl>
+          <p>Mouture fine, eau à 93 °C. Une crème noisette, un cacao profond et une pointe de fruit rouge en fin de bouche. Parfait seul, ou dans un lait chaud.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+      <h2>Questions fréquentes</h2>
+      <details><summary>D’où vient exactement ce café ?</summary><p>De la finca cafetera Alto Bonito, Vereda Llanitos, dans le canyon du Combeima, municipalité d’Ibagué (Tolima, Colombie), au pied du Nevado del Tolima, au-dessus de 1&nbsp;800&nbsp;mètres d’altitude.</p></details>
+      <details><summary>Que signifie « 84+ SCA » ?</summary><p>La Specialty Coffee Association évalue les cafés sur 100 points. Au-delà de 80, un café est classé « de spécialité » : aucun défaut majeur et des arômes distinctifs. Le nôtre dépasse 84 points.</p></details>
+      <details><summary>Grains ou moulu, que choisir ?</summary><p>En grains, le café garde ses arômes plus longtemps : idéal si vous avez un moulin. Sinon, choisissez la mouture adaptée à votre cafetière, nous la préparons pour vous.</p></details>
+      <details><summary>Comment fonctionne l’abonnement ?</summary><p data-lux="Vous choisissez votre rythme de livraison, et votre café vous est réservé à chaque récolte. Vous pouvez le modifier, le suspendre ou l’arrêter à tout moment, d’un simple message WhatsApp.">Vous choisissez votre rythme de livraison et vous économisez 15 % sur chaque envoi. Vous pouvez le modifier, le suspendre ou l’arrêter à tout moment, d’un simple message WhatsApp.</p></details>
+      <details><summary>Comment conserver mon café ?</summary><p>Dans son sachet bien refermé, à l’abri de la lumière, de la chaleur et de l’humidité. Évitez le réfrigérateur. Le meilleur moment : entre une et six semaines après la torréfaction.</p></details>
+    </section>
+
+    <!-- FIN : on termine sur ce que le visiteur est venu faire -->
+    <section class="close">
+      <h2>Votre premier café d’Alto Bonito.</h2>
+      <p>Une question avant de choisir ? Claire vous répond elle-même.</p>
+      <div class="close__actions">
+        <a class="btn btn--cerise" href="#boutique">Choisir mon café</a>
+        <a class="close__link" href="https://wa.me/33695430084" target="_blank" rel="noopener">Écrire à Claire sur WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <svg class="mark" viewBox="0 0 120 80" fill="none" aria-hidden="true">
+        <path d="M6 74 L31 12 L58 50 L88 6 L114 74" stroke="currentColor" stroke-width="7"/>
+        <path d="M79.4 18.6 L88 6 L96.6 27.4 L92 23 L88.5 27 L85 22 Z" fill="currentColor"/>
+        <path d="M58 58 C55 63 61 66 58 74" stroke="#C9374A" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <p>Café Mambo. Du Nevado del Tolima à votre table.</p>
+    </div>
+    <nav class="footer__links" aria-label="Liens secondaires">
+      <a href="#histoire">Notre histoire</a>
+      <a href="#terroir">La finca</a>
+      <a href="#boutique">Boutique</a>
+      <a href="#">Livraison et retours</a>
+      <a href="#">Mentions légales</a>
+      <a href="#">CGV</a>
+    </nav>
+    <p class="footer__small">© 2026 Café Mambo. Café 100 % colombien, Ibagué, Tolima.</p>
+    <p class="footer__small">Vidéos : Mixkit, licence libre.</p>
+    <!-- Maquettes à comparer avec la cliente : à retirer avant la mise en ligne -->
+    <p class="footer__versions">Maquettes : <a href="?v=1">1, espresso</a> <a href="?v=2">2, tasse</a> <a href="?v=3">3, prestige</a></p>
+  </footer>
+
+  <!-- Barre d'achat mobile -->
+  <div class="buybar" data-buybar>
+    <span><b>Alto Bonito</b> <span data-from>dès 16,90 €</span></span>
+    <a class="btn btn--cerise" href="#boutique">Choisir</a>
+  </div>
+
+  <!-- Panier -->
+  <aside class="cart" data-cart aria-label="Panier" aria-hidden="true">
+    <div class="cart__veil" data-cart-close></div>
+    <div class="cart__panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <header class="cart__head">
+        <h2 id="cart-title">Votre panier</h2>
+        <button class="cart__x" data-cart-close aria-label="Fermer le panier">×</button>
+      </header>
+      <div class="cart__ship">
+        <p data-ship-msg>Plus que 45,00 € pour la livraison offerte</p>
+        <span class="cart__progress"><i data-ship-bar></i></span>
+      </div>
+      <ul class="cart__items" data-cart-items></ul>
+      <footer class="cart__foot">
+        <p class="cart__total"><span>Total</span><b data-cart-total>0,00 €</b></p>
+        <button class="btn btn--cerise btn--block" data-checkout data-lux="Confier ma commande à Claire">Commander sur WhatsApp</button>
+        <p class="cart__note" data-lux="Votre sélection s’ouvre dans WhatsApp. Claire prépare votre commande elle-même et convient avec vous de la livraison et du paiement.">Votre panier s’ouvre dans WhatsApp, prêt à envoyer. Claire confirme la livraison et le paiement avec vous.</p>
+      </footer>
+    </div>
+  </aside>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+  <script src="js/coffee.js"></script>
+  <script src="js/pour.js"></script>
+  <script src="js/beans.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
