@@ -87,21 +87,21 @@
     }
     const ns = 'http://www.w3.org/2000/svg';
     const layer = (d, fill, depth) => { const p = document.createElementNS(ns, 'path'); p.setAttribute('d', d); p.setAttribute('fill', fill); p.dataset.depth = depth; svg.appendChild(p); return p; };
-    layer(ridge(470, 160, .35, 4), '#7d8d8a', .9);
-    layer(ridge(540, 140, .45, 4), '#5d6e6c', .7);
+    layer(ridge(470, 160, .35, 4), '#6AA081', .9);
+    layer(ridge(540, 140, .45, 4), '#4F7C62', .7);
     // la M : crête du Combeima à gauche, Nevado del Tolima à droite
     const g = document.createElementNS(ns, 'g'); g.dataset.depth = .5; svg.appendChild(g);
     const m = document.createElementNS(ns, 'path');
     m.setAttribute('d', 'M-20 900 L-20 720 C 160 640, 330 470, 520 300 C 545 280, 560 285, 580 300 C 680 380, 740 470, 800 560 C 850 470, 930 330, 1040 205 C 1060 185, 1080 185, 1100 205 C 1250 360, 1420 560, 1620 700 L1620 900 Z');
     const defs = document.createElementNS(ns, 'defs');
-    defs.innerHTML = '<linearGradient id="mface" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#55686a"/><stop offset=".55" stop-color="#3a4a4a"/><stop offset="1" stop-color="#26302f"/></linearGradient>';
+    defs.innerHTML = '<linearGradient id="mface" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A755C"/><stop offset=".55" stop-color="#335140"/><stop offset="1" stop-color="#223429"/></linearGradient>';
     svg.appendChild(defs);
     m.setAttribute('fill', 'url(#mface)'); g.appendChild(m);
     const snow = document.createElementNS(ns, 'path');
     snow.setAttribute('d', 'M985 268 C 1010 236, 1030 210, 1040 205 C 1060 185, 1080 185, 1100 205 C 1125 230, 1150 258, 1172 290 L1150 282 L1132 300 L1110 276 L1090 298 L1070 272 L1048 296 L1028 274 L1006 290 Z');
-    snow.setAttribute('fill', '#EEF1EC'); g.appendChild(snow);
-    layer(ridge(700, 110, .6, 4), '#2c393a', .3);
-    layer(ridge(800, 70, .9, 3), '#1B2224', .1);
+    snow.setAttribute('fill', '#EEF6F0'); g.appendChild(snow);
+    layer(ridge(700, 110, .6, 4), '#283E31', .3);
+    layer(ridge(800, 70, .9, 3), '#112019', .1);
   })();
 
   /* ---------------- Animations GSAP ---------------- */

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" fill="none">
+  <title>Café Mambo</title>
+  <!-- Version pour fond clair ou menthe : le turquoise y serait illisible, le río passe en café -->
+  <path d="M6 74 L31 12 L58 50 L88 6 L114 74" stroke="#0F1E17" stroke-width="7" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="square"/>
+  <path d="M79.4 18.6 L88 6 L96.6 27.4 L92 23 L88.5 27 L85 22 Z" fill="#0F1E17"/>
+  <path d="M58 58 C55 63 61 66 58 74" stroke="#8C4216" stroke-width="3" stroke-linecap="round"/>
+</svg>

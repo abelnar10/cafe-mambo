@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" fill="none">
   <title>Café Mambo</title>
-  <!-- La M: crête du Combeima (gauche) + Nevado del Tolima (droite), la vallée au centre -->
-  <path d="M6 74 L31 12 L58 50 L88 6 L114 74" stroke="#EEF1EC" stroke-width="7" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="square"/>
+  <!-- Version pour fond sombre. La M : crête du Combeima (gauche) + Nevado del Tolima (droite) -->
+  <path d="M6 74 L31 12 L58 50 L88 6 L114 74" stroke="#A7D9B8" stroke-width="7" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="square"/>
   <!-- Neiges éternelles du Nevado -->
-  <path d="M79.4 18.6 L88 6 L96.6 27.4 L92 23 L88.5 27 L85 22 Z" fill="#EEF1EC"/>
-  <!-- Le río Combeima qui descend de la vallée -->
-  <path d="M58 58 C55 63 61 66 58 74" stroke="#9E1C2C" stroke-width="3" stroke-linecap="round"/>
+  <path d="M79.4 18.6 L88 6 L96.6 27.4 L92 23 L88.5 27 L85 22 Z" fill="#EEF6F0"/>
+  <!-- Le río Combeima -->
+  <path d="M58 58 C55 63 61 66 58 74" stroke="#25C7D9" stroke-width="3" stroke-linecap="round"/>
 </svg>

@@ -57,7 +57,7 @@
     renderer.toneMappingExposure = 1.15;
 
     const scene = new THREE.Scene();
-    scene.fog = new THREE.Fog(0x1b2224, 5.5, 15);
+    scene.fog = new THREE.Fog(0x112019, 5.5, 15);
     scene.environment = window.MamboEnv(THREE, renderer);
     const cam = new THREE.PerspectiveCamera(40, 1, 0.1, 40);
     cam.position.z = 6;
